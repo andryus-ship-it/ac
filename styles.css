@@ -1,0 +1,232 @@
+/* Reset básico para melhor consistência */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif; 
+    line-height: 1.6;
+    color: #333; 
+    background-color: #f8f8f8; /* Fundo levemente cinza */
+}
+
+/* --- Cabeçalho (Navbar) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 80px; 
+    background-color: #fff; 
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.navbar nav ul li {
+    margin-left: 30px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.navbar nav ul li a:hover {
+    color: #000; 
+}
+
+/* --- Seção Principal (Hero Section) --- */
+.hero-section {
+    display: flex;
+    max-width: 1200px; 
+    margin: 60px auto; 
+    padding: 0 40px; 
+    gap: 40px; 
+    align-items: flex-start; 
+}
+
+/* Contêiner da Imagem */
+.image-container {
+    flex: 1; 
+    min-width: 300px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+    border-radius: 4px; 
+    overflow: hidden; 
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Contêiner do Conteúdo/Texto */
+.content-container {
+    flex: 1.5; 
+    padding: 20px 0;
+}
+
+.content-container h1 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #000;
+}
+
+.content-container p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #444;
+}
+
+/* --- SEÇÃO SECUNDÁRIA: CURIOSIDADES --- */
+.curiosities-section {
+    background-color: #ffffff; 
+    padding: 60px 40px;
+    border-top: 1px solid #eee;
+}
+
+.curiosities-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.curiosities-container h2 {
+    font-size: 30px;
+    color: #000;
+    margin-bottom: 40px;
+}
+
+.fact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 30px; 
+    margin-bottom: 40px;
+}
+
+.fact-item {
+    padding: 25px;
+    background-color: #f0f0f0; 
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.fact-item:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+.fact-item h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.fact-item p {
+    font-size: 16px;
+    color: #666;
+}
+
+.final-note {
+    font-style: italic;
+    font-size: 18px;
+    color: #555;
+    margin-top: 20px;
+}
+
+/* --- ESTILO PARA A FOTO DA BOLA DE OURO --- */
+.award-image-container {
+    margin-top: 50px; 
+    display: flex;
+    justify-content: center; 
+}
+
+.award-image-container img {
+    max-width: 600px; 
+    width: 100%; 
+    height: auto;
+    border-radius: 8px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); 
+}
+
+
+/* --- Responsividade --- */
+@media (max-width: 1000px) {
+    .fact-grid {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 20px 20px;
+    }
+
+    .hero-section {
+        flex-direction: column; 
+        align-items: center;
+        padding: 0 20px;
+    }
+
+    .image-container {
+        width: 100%;
+        max-width: 400px; 
+        margin-bottom: 30px;
+    }
+    
+    .content-container {
+        padding: 0;
+    }
+
+    .content-container h1 {
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .award-image-container img {
+        max-width: 90%; 
+    }
+}
+
+@media (max-width: 600px) {
+    .fact-grid {
+        grid-template-columns: 1fr; 
+    }
+    .curiosities-section {
+        padding: 40px 20px;
+    }
+}
+/* --- NOVO ESTILO PARA A FOTO NA SEÇÃO PRINCIPAL --- */
+
+.bola-ouro-principal {
+    margin-bottom: 25px; /* Espaço após a foto antes do texto */
+}
+
+.bola-ouro-principal img {
+    max-width: 250px; /* Tamanho da foto na coluna de texto */
+    width: 100%; 
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1); 
+    display: block;
+}
+
+/* Opcional: Remover o estilo da imagem que estava na seção de baixo (se você não o removeu) */
+.award-image-container {
+    display: none; 
+}
